@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEZALEEL — Taller de Reparación de Calzado</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ══════════ HEADER / NAVEGACIÓN ══════════ -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-shoe-prints"></i>
+                <span>BEZALEEL</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ══════════ HERO SECTION ══════════ -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">✦ Artesanía &amp; Calidad ✦</p>
+            <h1 class="hero-title">BEZALEEL</h1>
+            <p class="hero-description">
+                Damos nueva vida a tus zapatos favoritos. Reparación artesanal con más de
+                15 años de experiencia cuidando cada detalle.
+            </p>
+            <div class="hero-buttons">
+                <a href="#galeria" class="btn btn-primary">Ver Trabajos</a>
+                <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desliza</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ══════════ SERVICIOS ══════════ -->
+    <section id="servicios" class="section servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="section-line"></div>
+            <div class="servicios-grid" id="serviciosGrid">
+                <!-- Se generan dinámicamente con POO -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ GALERÍA ANTES / DESPUÉS ══════════ -->
+    <section id="galeria" class="section galeria">
+        <div class="container">
+            <h2 class="section-title">Nuestros Trabajos</h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Selecciona una tarjeta para ver la transformación</p>
+            <div class="galeria-grid" id="galeriaGrid">
+                <!-- Se generan dinámicamente con POO + TypeScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ SOBRE NOSOTROS ══════════ -->
+    <section id="nosotros" class="section nosotros">
+        <div class="container">
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h2 class="section-title">Sobre Nosotros</h2>
+                    <div class="section-line-left"></div>
+                    <p>
+                        En <strong>BEZALEEL</strong> creemos que cada par de zapatos cuenta una historia.
+                        Nuestro taller, fundado con la pasión por el oficio artesanal, se dedica a
+                        restaurar, reparar y transformar calzado de todas las marcas y estilos.
+                    </p>
+                    <p>
+                        Utilizamos materiales de primera calidad y técnicas tradicionales combinadas
+                        con herramientas modernas para garantizar resultados impecables.
+                    </p>
+                    <p>BEZALEEL es un nombre fantástico; en la historia bíblica, Bezaleel fue el artesano principal del Tabernáculo, dotado de habilidad, inteligencia y conocimiento en todo tipo de artesanía.</p>
+                    <div class="stats-row" id="statsRow">
+                        <!-- Se generan con POO -->
+                    </div>
+                </div>
+                <div class="nosotros-image">
+                    <div class="image-frame">
+                        <i class="fas fa-tools"></i>
+                        <span>Artesanía desde 2009</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ CONTACTO ══════════ -->
+    <section id="contacto" class="section contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="section-line"></div>
+            <div class="contacto-grid">
+                <div class="contacto-info" id="contactoInfo">
+                    <!-- Se genera con POO -->
+                </div>
+                <form class="contacto-form" id="contactoForm">
+                    <div class="form-group">
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Qué necesitas reparar?" required></textarea>
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-shoe-prints"></i>
+                    <span>BEZALEEL</span>
+                </div>
+                <p class="footer-text">Reparación artesanal de calzado con amor y dedicación.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2010 BEZALEEL. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón WhatsApp flotante -->
+    <a href="https://wa.me/5211234567890" class="whatsapp-float" target="_blank" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <!-- POO con JavaScript -->
+    <script src="js/poo-classes.js"></script>
+    <script src="js/galeria-manager.js"></script>
+    <!-- TypeScript compilado a JavaScript -->
+    <script src="js/ts-compiled.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
