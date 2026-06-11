@@ -1,8 +1,6 @@
-/* ═══════════════════════════════════════════
-   POO CON JAVASCRIPT — Clases del sitio BEZALEEL
-   ═══════════════════════════════════════════ */
+/* POO CON JAVASCRIPT — Clases del sitio BEZALEEL */
 
-// ─── CLASE BASE: Componente del sitio ───
+// CLASE BASE: Componente del sitio
 class ComponenteSitio {
     constructor(id, tipo) {
         this.id = id;
@@ -21,7 +19,7 @@ class ComponenteSitio {
     }
 }
 
-// ─── CLASE: Servicio ───
+// CLASE: Servicio 
 class Servicio extends ComponenteSitio {
     constructor(icono, titulo, descripcion) {
         super('', 'servicio');
@@ -46,7 +44,7 @@ class Servicio extends ComponenteSitio {
     }
 }
 
-// ─── CLASE: Gestión de Servicios ───
+// CLASE: Gestión de Servicios 
 class GestorServicios extends ComponenteSitio {
     constructor(idContenedor) {
         super(idContenedor, 'gestor-servicios');
@@ -70,7 +68,7 @@ class GestorServicios extends ComponenteSitio {
     }
 }
 
-// ─── CLASE: Información de Contacto ───
+// CLASE: Información de Contacto 
 class InfoContacto {
     constructor(icono, titulo, texto) {
         this.icono = icono;
@@ -96,7 +94,7 @@ class InfoContacto {
     }
 }
 
-// ─── CLASE: Gestor de Contacto ───
+// CLASE: Gestor de Contacto 
 class GestorContacto {
     constructor(idContenedor) {
         this.contenedor = document.getElementById(idContenedor);
@@ -119,7 +117,7 @@ class GestorContacto {
     }
 }
 
-// ─── CLASE: Estadísticas ───
+// CLASE: Estadísticas 
 class Estadistica {
     constructor(numero, etiqueta) {
         this.numero = numero;
@@ -139,7 +137,7 @@ class Estadistica {
     }
 }
 
-// ─── CLASE: Validador de Formulario ───
+// CLASE: Validador de Formulario 
 class ValidadorFormulario {
     constructor(formulario) {
         this.formulario = formulario;

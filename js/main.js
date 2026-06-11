@@ -1,13 +1,11 @@
-/* ═══════════════════════════════════════════
-   MAIN.JS — Inicialización del sitio BEZALEEL
-   Usa POO con JS y POO con TypeScript compilado
-   ═══════════════════════════════════════════ */
+/* MAIN.JS — Inicialización del sitio BEZALEEL
+   Usa POO con JS y POO con TypeScript compilado */
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    // ══════════════════════════════════════════
+    
     //  1. SERVICIOS — Usando POO con JavaScript
-    // ══════════════════════════════════════════
+    
 
     const gestorServicios = new GestorServicios('serviciosGrid');
 
@@ -38,13 +36,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gestorServicios.render();
 
-    // ══════════════════════════════════════════
+    
     //  2. GALERÍA — Usando POO con JavaScript
-    // ══════════════════════════════════════════
+    
 
     const gestorGaleria = new GestorGaleria('galeriaGrid');
 
-    // Imágenes de ejemplo (reemplaza con tus fotos reales)
+    // Imágenes de calzado 
     const trabajosJS = [
         new TrabajoReparacion(
             'Bota de Cuero Clásica',
@@ -72,23 +70,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gestorGaleria.render();
 
-    // ══════════════════════════════════════════
+    
     //  3. CONTACTO — Usando POO con JavaScript
-    // ══════════════════════════════════════════
+    
 
     const gestorContacto = new GestorContacto('contactoInfo');
 
     gestorContacto.agregarInfo(
         new InfoContacto('fas fa-map-marker-alt', 'Dirección',
-            'Calle Principal #123, Col. Centro, Ciudad')
+            '1 Avenida 15-55, Centro, Ciudad')
     );
     gestorContacto.agregarInfo(
         new InfoContacto('fas fa-phone-alt', 'Teléfono',
-            '+52 (123) 456-7890')
+            '+502 52747234')
     );
     gestorContacto.agregarInfo(
         new InfoContacto('fas fa-clock', 'Horario',
-            'Lun - Vie: 9:00 - 19:00\nSáb: 9:00 - 14:00')
+            'Lun - Jue: 9:00 - 18:00\nVie: 9:00 - 15:00')
     );
     gestorContacto.agregarInfo(
         new InfoContacto('fas fa-envelope', 'Email',
@@ -97,9 +95,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gestorContacto.render();
 
-    // ══════════════════════════════════════════
+    
     //  4. ESTADÍSTICAS — Usando TypeScript compilado
-    // ══════════════════════════════════════════
+    
 
     const gestorStats = new GestorRenderizado('statsRow');
 
@@ -118,10 +116,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gestorStats.render();
 
-    // ══════════════════════════════════════════
+    
     //  5. GALERÍA ADICIONAL — Usando TypeScript compilado
     //     (demostramos TS con la misma galería)
-    // ══════════════════════════════════════════
+    
 
     // Nota: Para no duplicar, aquí podrías añadir más cards con TS
     // Si quieres más trabajos, descomenta:
@@ -136,15 +134,15 @@ document.addEventListener('DOMContentLoaded', () => {
     gestorGaleriaTS.render();
     */
 
-    // ══════════════════════════════════════════
+    
     //  6. UTILIDADES — Usando TypeScript compilado
-    // ══════════════════════════════════════════
+    
 
     UtilidadesSitio.iniciar();
 
-    // ══════════════════════════════════════════
+    
     //  7. ANIMACIÓN DE SCROLL REVEAL
-    // ══════════════════════════════════════════
+    
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {

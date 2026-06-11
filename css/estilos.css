@@ -1,9 +1,6 @@
-/* ═══════════════════════════════════════════
-   BEZALEEL — Paleta de Colores Elegante
-   Marrón oscuro, dorado, beige, crema
-   ═══════════════════════════════════════════ */
+/* Paleta de Colores Marrón oscuro, dorado, beige, crema */
 
-/* ---------- VARIABLES CSS ---------- */
+/* VARIABLES CSS  */
 :root {
     --color-primary: #2C1810;
     --color-secondary: #5C3D2E;
@@ -23,7 +20,7 @@
     --transition: all 0.3s ease;
 }
 
-/* ---------- RESET ---------- */
+/* RESET  */
 *, *::before, *::after {
     margin: 0;
     padding: 0;
@@ -63,7 +60,7 @@ img { max-width: 100%; display: block; }
     padding: 0 20px;
 }
 
-/* ---------- BOTONES ---------- */
+/* BOTONES  */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -110,7 +107,7 @@ img { max-width: 100%; display: block; }
     justify-content: center;
 }
 
-/* ---------- SECCIONES ---------- */
+/* SECCIONES  */
 .section {
     padding: 100px 0;
 }
@@ -145,7 +142,7 @@ img { max-width: 100%; display: block; }
     margin-bottom: 50px;
 }
 
-/* ---------- HEADER / NAVBAR ---------- */
+/* HEADER / NAVBAR  */
 #header {
     position: fixed;
     top: 0;
@@ -238,7 +235,7 @@ img { max-width: 100%; display: block; }
     transition: var(--transition);
 }
 
-/* ---------- HERO ---------- */
+/* HERO  */
 .hero {
     position: relative;
     height: 100vh;
@@ -331,7 +328,7 @@ img { max-width: 100%; display: block; }
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* ---------- SERVICIOS ---------- */
+/* SERVICIOS  */
 .servicios {
     background: var(--color-cream);
 }
@@ -406,7 +403,7 @@ img { max-width: 100%; display: block; }
     font-size: 0.9rem;
 }
 
-/* ---------- GALERÍA — FLIP CARDS ---------- */
+/* GALERÍA — FLIP CARDS  */
 .galeria {
     background: var(--color-white);
 }
@@ -591,7 +588,7 @@ img { max-width: 100%; display: block; }
     font-size: 0.8rem;
 }
 
-/* ---------- NOSOTROS ---------- */
+/* NOSOTROS  */
 .nosotros {
     background: var(--color-cream);
 }
@@ -675,7 +672,7 @@ img { max-width: 100%; display: block; }
     letter-spacing: 2px;
 }
 
-/* ---------- CONTACTO ---------- */
+/* CONTACTO */
 .contacto {
     background: var(--color-white);
 }
@@ -844,7 +841,7 @@ img { max-width: 100%; display: block; }
     color: rgba(245, 240, 235, 0.4);
 }
 
-/* ---------- WHATSAPP FLOTANTE ---------- */
+/* WHATSAPP FLOTANTE  */
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
@@ -868,7 +865,7 @@ img { max-width: 100%; display: block; }
     box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
 }
 
-/* ══════════ RESPONSIVE ══════════ */
+/* RESPONSIVE  */
 @media (max-width: 992px) {
     .nosotros-content {
         grid-template-columns: 1fr;

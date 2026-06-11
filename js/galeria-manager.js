@@ -1,6 +1,4 @@
-/* ═══════════════════════════════════════════
-   GESTOR DE GALERÍA — POO con JavaScript
-   ═══════════════════════════════════════════ */
+/* GESTOR DE GALERÍA — POO con JavaScript */
 
 // ─── CLASE: Trabajo de reparación ───
 class TrabajoReparacion {
@@ -12,7 +10,7 @@ class TrabajoReparacion {
     }
 }
 
-// ─── CLASE: Flip Card (galería) ───
+// CLASE: Flip Card (galería) 
 class FlipCard {
     constructor(trabajo) {
         this.trabajo = trabajo;
@@ -61,7 +59,7 @@ class FlipCard {
     }
 }
 
-// ─── CLASE: Gestor de Galería ───
+// CLASE: Gestor de Galería 
 class GestorGaleria {
     constructor(idContenedor) {
         this.contenedor = document.getElementById(idContenedor);

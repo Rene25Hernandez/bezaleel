@@ -1,8 +1,6 @@
-/* ═══════════════════════════════════════════
-   POO CON TYPESCRIPT — Clases para BEZALEEL
-   ═══════════════════════════════════════════ */
+/* POO CON TYPESCRIPT — Clases para BEZALEEL */
 
-// ─── INTERFACES ───
+// INTERFACES
 interface ITrabajoReparacion {
     titulo: string;
     descripcion: string;
@@ -27,7 +25,7 @@ interface IEstadisticaData {
     etiqueta: string;
 }
 
-// ─── CLASE ABSTRACTA: Base para componentes renderizables ───
+// CLASE ABSTRACTA: Base para componentes renderizables 
 abstract class ComponenteRenderizable<T> {
     protected datos: T;
 
@@ -38,7 +36,7 @@ abstract class ComponenteRenderizable<T> {
     abstract render(): HTMLElement;
 }
 
-// ─── CLASE: Servicio (TypeScript) ───
+// CLASE: Servicio (TypeScript)
 class ServicioTS extends ComponenteRenderizable<IServicioData> {
     constructor(datos: IServicioData) {
         super(datos);
@@ -60,7 +58,7 @@ class ServicioTS extends ComponenteRenderizable<IServicioData> {
     }
 }
 
-// ─── CLASE: Flip Card con TS ───
+// CLASE: Flip Card con TS
 class FlipCardTS extends ComponenteRenderizable<ITrabajoReparacion> {
     constructor(datos: ITrabajoReparacion) {
         super(datos);
@@ -105,7 +103,7 @@ class FlipCardTS extends ComponenteRenderizable<ITrabajoReparacion> {
     }
 }
 
-// ─── CLASE: Info Contacto (TypeScript) ───
+// CLASE: Info Contacto (TypeScript)
 class InfoContactoTS extends ComponenteRenderizable<IInfoContacto> {
     constructor(datos: IInfoContacto) {
         super(datos);
@@ -129,7 +127,7 @@ class InfoContactoTS extends ComponenteRenderizable<IInfoContacto> {
     }
 }
 
-// ─── CLASE: Estadística (TypeScript) ───
+// CLASE: Estadística (TypeScript) 
 class EstadisticaTS extends ComponenteRenderizable<IEstadisticaData> {
     constructor(datos: IEstadisticaData) {
         super(datos);
@@ -148,7 +146,7 @@ class EstadisticaTS extends ComponenteRenderizable<IEstadisticaData> {
     }
 }
 
-// ─── CLASE GENÉRICA: Gestor de renderizado con TypeScript ───
+// CLASE GENÉRICA: Gestor de renderizado con TypeScript 
 class GestorRenderizado<T> {
     protected elementos: ComponenteRenderizable<T>[];
     protected idContenedor: string;
@@ -175,7 +173,7 @@ class GestorRenderizado<T> {
     }
 }
 
-// ─── CLASE: Utilidades del sitio ───
+// CLASE: Utilidades del sitio 
 class UtilidadesSitio {
     static headerScroll(): void {
         const header = document.getElementById('header');
